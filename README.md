@@ -8,7 +8,7 @@ Created by [Bosnianlandmine](https://github.com/landmine111).
 
 - `extension/` — Chromium MV3 build folder to load unpacked, plus the shared extension source (`core/`, `overrides/`).
 - `extension-firefox/` — Firefox MV3 build folder.
-- `dist/kompas-firefox-0.4.4.xpi` — packaged Firefox build.
+- `dist/kompas-firefox-0.4.5.xpi` — packaged Firefox build.
 
 ## Install
 
@@ -22,7 +22,7 @@ Created by [Bosnianlandmine](https://github.com/landmine111).
 ### Firefox
 
 1. Open `about:debugging#/runtime/this-firefox`.
-2. Choose **Load Temporary Add-on** and select `extension-firefox/manifest.json` or `dist/kompas-firefox-0.4.4.xpi`.
+2. Choose **Load Temporary Add-on** and select `extension-firefox/manifest.json` or `dist/kompas-firefox-0.4.5.xpi`.
 3. Open `https://ucenik.edukom.org` and sign in normally.
 
 Temporary add-ons disappear when Firefox closes. For a permanent unsigned install, use Firefox Developer Edition or ESR with `xpinstall.signatures.required` set to `false`, or submit the XPI to addons.mozilla.org for signing.

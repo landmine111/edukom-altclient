@@ -201,5 +201,5 @@ export const api = {
     }
   }),
   clearCache: wrap(() => engine.clearCache()),
-  health: wrap(async () => ({ ok: true, version: 'ext-0.4.4', time: nowIso() })),
+  health: wrap(async () => ({ ok: true, version: 'ext-0.4.5', time: nowIso() })),
 };

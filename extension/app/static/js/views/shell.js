@@ -252,6 +252,11 @@ export function renderToasts(app) {
     </div>`).join('')}</div>`;
 }
 
+function renderCredit(app) {
+  if (app.route !== 'settings') return '';
+  return `<div class="ext-credit">${icon('star')} <span>${e(t('settings.credit'))} <a href="https://github.com/landmine111" target="_blank" rel="noopener noreferrer">Bosnianlandmine</a></span></div>`;
+}
+
 export function renderApp(app) {
   const isLoginScreen = app.ui.loginScreen && !app.route;
   // Login is handled by app.js when app.ui.loginScreen is true.
@@ -268,5 +273,6 @@ export function renderApp(app) {
     ${renderNotifPopover(app)}
     ${renderYearPopover(app)}
     ${renderModal(app)}
+    ${renderCredit(app)}
   </div>`;
 }
