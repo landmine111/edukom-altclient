@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Kompas",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Kompas student client for Edukom: grades, schedule, absences, messages and help desk, with a local offline cache.",
   "homepage_url": "https://github.com/landmine111",
   "developer": {
