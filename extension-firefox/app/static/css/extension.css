@@ -1,0 +1,152 @@
+/* Layout additions used only by the extension. */
+
+.ext-login-hint {
+  margin: 12px 0 4px;
+  line-height: 1.5;
+}
+
+.ext-login .login-card .btn-block + .btn-block {
+  margin-top: 8px;
+}
+
+.ext-settings-grid { align-items: start; }
+
+/* Settings student card. */
+.stc-top { align-items: flex-start; }
+.stc-name-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.stc-status { flex: none; }
+.stc-parentname { margin-top: 2px; font-size: 12px; color: var(--muted); }
+.stc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 18px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.stc-item { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.stc-item > span { font-size: 10.5px; font-weight: 600; color: var(--muted); }
+.stc-item > b { font-size: 12.5px; font-weight: 700; line-height: 1.4; color: var(--ink); overflow-wrap: anywhere; }
+.stc-wide { grid-column: 1 / -1; }
+.stc-family { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.stc-person { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; }
+.stc-person b { font-size: 12.5px; font-weight: 700; color: var(--ink); }
+.stc-person small { font-size: 11px; color: var(--muted); }
+.stc-actions { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+@media (max-width: 640px) {
+  .stc-grid { grid-template-columns: 1fr; }
+}
+
+/* Free-day layout: stat cards sit under the next-class card so the grade card aligns with both. */
+.overview-head .greeting { margin-bottom: 0; }
+.overview-top.ov-top-compact { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: stretch; }
+.overview-top.ov-top-compact > .ov-top-left { grid-column: 1; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.overview-top.ov-top-compact > .hero-avg { grid-column: 2; }
+.overview-top.ov-top-compact .hero-next { grid-column: auto; }
+.overview-top.ov-top-compact .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 1120px) {
+  .overview-top.ov-top-compact { grid-template-columns: 1fr; }
+  .overview-top.ov-top-compact > .ov-top-left,
+  .overview-top.ov-top-compact > .hero-avg { grid-column: 1 / -1; }
+}
+
+/* Hide helper text left over from shared pages. */
+.help-reply-hint { display: none; }
+.page-sub:empty { display: none; }
+
+/* Notification switch inside the bell popover. */
+.notif-pop-foot-row { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; }
+.notif-pop-foot-row .link-btn { margin-left: auto; }
+.notif-pop-foot-row .switch-label { font-size: 11.5px; }
+.notif-denied { max-width: 220px; line-height: 1.35; }
+
+/* Collapsible planner and school-year comparison. */
+.card.g-tool {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+.g-tool-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 16px;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+}
+.g-tool-head:hover { background: var(--surface-2); }
+.g-tool-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 13.5px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+}
+.g-tool-title svg { width: 16px; height: 16px; flex: none; color: var(--muted); }
+.g-tool-meta {
+  margin-left: auto;
+  min-width: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.g-tool-chev {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: var(--muted);
+  transition: transform .15s;
+}
+.g-tool-chev svg { width: 16px; height: 16px; }
+.g-tool.open .g-tool-chev { transform: rotate(180deg); }
+.g-tool-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 16px 15px;
+  border-top: 1px solid var(--line);
+}
+.g-tool-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.plan-block { display: flex; flex-direction: column; gap: 4px; }
+.plan-block-label { font-size: 12px; font-weight: 700; color: var(--ink-2); margin-bottom: 2px; }
+.plan-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.plan-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 86px;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 12.5px;
+}
+.plan-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.plan-subj { min-width: 0; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+.plan-move { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.plan-move .grade-pill { justify-content: center; min-width: 26px; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; }
+.plan-arrow { color: var(--muted); font-size: 12px; }
+.plan-avg { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 640px) {
+  .g-tool-head { min-height: 48px; padding: 11px 13px; }
+  .g-tool-body { padding: 10px 13px 13px; }
+  .g-tool-meta { display: none; }
+  .plan-row { grid-template-columns: minmax(0, 1fr) auto; }
+  .plan-avg { grid-column: 1 / -1; margin-top: -5px; text-align: left; }
+}

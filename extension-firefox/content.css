@@ -1,0 +1,59 @@
+/* Injected on ucenik.edukom.org while the overlay or classic toggle is active. */
+html.kompas-ext-active,
+html.kompas-ext-active body {
+  overflow: hidden !important;
+}
+html.kompas-ext-active body > * {
+  visibility: hidden !important;
+}
+#kompas-ext-root {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 2147483646 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: #f4f1ea !important;
+  display: block !important;
+  visibility: visible !important;
+}
+#kompas-ext-frame {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: #f4f1ea !important;
+  visibility: visible !important;
+}
+#kompas-ext-classic-btn {
+  position: fixed !important;
+  right: 18px !important;
+  bottom: 18px !important;
+  z-index: 2147483647 !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  padding: 0 16px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(24, 22, 18, 0.18) !important;
+  background: #17150f !important;
+  color: #fffdf6 !important;
+  font: 700 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  letter-spacing: 0.02em !important;
+  cursor: pointer !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28) !important;
+}
+#kompas-ext-classic-btn:hover {
+  background: #2a261c !important;
+}
+#kompas-ext-classic-btn:active {
+  transform: translateY(1px) !important;
+}
+#kompas-ext-classic-btn:focus-visible {
+  outline: 2px solid #fffdf6 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 2px #17150f, 0 0 0 4px #fffdf6, 0 10px 28px rgba(0, 0, 0, 0.28) !important;
+}

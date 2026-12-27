@@ -1,0 +1,202 @@
+/* Kompas — responsive refinements */
+
+@media (max-width: 1180px) {
+  .grades-hero { grid-template-columns: auto minmax(0, 1fr); }
+  .gh-dist { grid-column: 1 / -1; border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 15px; }
+  .overview-bottom > .span-5 { grid-column: span 7; }
+  .overview-bottom > .span-4 { grid-column: span 5; }
+  .overview-bottom > .span-3 { grid-column: span 12; }
+  .abs-mini-top { max-width: 420px; }
+}
+
+@media (max-width: 1120px) {
+  .overview-top .hero-next, .overview-top .hero-avg { grid-column: span 12; }
+  .overview-mid > .span-7, .overview-mid > .span-5 { grid-column: span 12; }
+  .abs-grid > .span-7, .abs-grid > .span-5 { grid-column: span 12; }
+  .cal-layout > .span-8, .cal-layout > .span-4 { grid-column: span 12; }
+  .settings-grid > .span-7, .settings-grid > .span-5 { grid-column: span 12; }
+  .stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .abs-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .act-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 920px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .bottom-nav { display: flex; }
+  .only-mobile { display: inline-flex !important; }
+  .icon-btn.only-mobile { display: grid !important; }
+  .only-desktop { display: none !important; }
+  .topbar { padding: 10px 16px; }
+  .top-sub { display: none; }
+  .top-right .pill { display: none; }
+  .year-pop { top: 50px; left: 12px; right: 12px; width: auto; }
+  .banner-year { flex-wrap: wrap; }
+  .banners { padding: 10px 16px 0; }
+  .page { padding: 16px 16px 106px; }
+  .toasts { left: 12px; right: 12px; bottom: 84px; align-items: stretch; }
+  .toast { max-width: none; }
+  .messages-layout { grid-template-columns: minmax(0, 1fr); height: calc(100vh - 196px); min-height: 470px; width: 100%; }
+  .messages-layout .thread-pane { display: none; }
+  .messages-layout.thread-open .conv-pane { display: none; }
+  .messages-layout.thread-open .thread-pane { display: flex; }
+  .conv-pane { border-right: none; }
+  .login-screen { grid-template-columns: 1fr; }
+  .login-art { padding: 24px 22px 24px; border-radius: 0 0 32px 32px; gap: 14px; }
+  .art-cards, .art-features { display: none; }
+  .art-copy h1 { font-size: 28px; }
+  .art-copy p { font-size: 13px; margin-top: 9px; }
+  .login-right { padding: 22px 16px 40px; align-items: flex-start; }
+  .login-card { padding: 22px 18px 20px; }
+  .login-env { padding: 0 8px; }
+}
+
+@media (max-width: 820px) {
+  .courses-grid { grid-template-columns: 1fr; }
+  .overview-bottom > .span-5, .overview-bottom > .span-4, .overview-bottom > .span-3 { grid-column: span 12; }
+  .recent-abs { grid-template-columns: 1fr; }
+  .fresh-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+  /* Grades hero: compact mobile layout — eyebrow/title, centred ring, 3 stat tiles, best subject, distribution. */
+  .grades-hero { grid-template-columns: 1fr; gap: 10px; }
+  .gh-main { display: contents; }
+  .grades-hero > .gh-main > .eyebrow { grid-row: 1; }
+  .grades-hero .gh-title { grid-row: 2; margin: 0; font-size: 19px; }
+  .gh-ring { grid-row: 3; align-items: center; justify-self: center; gap: 6px; }
+  .gh-ring .ring-wrap { width: 132px !important; height: 132px !important; }
+  .gh-ring .ring-wrap svg { width: 132px; height: 132px; }
+  .gh-ring .ring-value { font-size: 29px; }
+  .gh-ring-caption { font-size: 13px; }
+  .gh-stats { grid-row: 4; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 2px 0 0; }
+  .gh-stats .mini-stat { background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 8px 9px; min-width: 0; }
+  .gh-stats .mini-stat b { font-size: 18px; }
+  .gh-stats .mini-stat span { display: block; font-size: 10px; line-height: 1.25; margin-top: 1px; }
+  .best-subject { grid-row: 5; }
+  .best-subject b { overflow-wrap: anywhere; }
+  .gh-dist { grid-row: 6; padding-top: 13px; margin-top: 2px; }
+  .gh-note { margin-top: 10px; }
+}
+
+@media (max-width: 640px) {
+  .page { padding: 12px 12px 104px; }
+  .card { padding: 16px; border-radius: 20px; }
+  .grid { gap: 12px; }
+  .page-stack { gap: 14px; }
+  .top-title { font-size: 15px; }
+  .top-sub { display: none; }
+  .top-right { gap: 6px; }
+  .sync-top { width: 38px; height: 38px; padding: 0; }
+  .sync-top .sync-label { display: none; }
+  .topbar { padding: 9px 12px; }
+  .banners { padding: 9px 12px 0; }
+  .banner { flex-wrap: wrap; font-size: 11.5px; padding: 8px 10px; }
+  .banner .btn { margin-left: auto; }
+  .stats-row { gap: 10px; }
+  .stat-card { padding: 11px; gap: 8px; border-radius: 16px; }
+  .stat-ic { width: 36px; height: 36px; border-radius: 12px; }
+  .stat-ic svg { width: 17px; height: 17px; }
+  .stat-value { font-size: 17px; }
+  .stat-label { font-size: 10.5px; }
+  .stat-body small { font-size: 9.5px; }
+  .abs-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .abs-stat { padding: 11px; border-radius: 16px; }
+  .abs-stat b { font-size: 17px; }
+  .act-grid { grid-template-columns: 1fr; }
+  .hero-avg-body { justify-content: center; }
+  .hero-next, .hero-avg { padding: 16px; }
+  .hero-next-top { align-items: flex-start; }
+  .cal-cell { min-height: 42px; padding: 5px; border-radius: 10px; }
+  .cal-day { font-size: 11px; }
+  .cal-grid { gap: 4px; }
+  .cal-weekdays { gap: 4px; }
+  .cal-cell-lg { min-height: 52px; padding: 4px; }
+  .cal-chips { display: none; }
+  .cal-cell-lg.has-items .cal-day { color: var(--accent); }
+  .month-label { min-width: 108px; font-size: 12px; }
+  .exam-card { padding: 12px; gap: 10px; border-radius: 17px; flex-wrap: wrap; }
+  .date-badge.lg { width: 52px; padding: 8px 2px; }
+  .date-badge.lg b { font-size: 19px; }
+  .exam-side { margin-left: auto; align-self: center; }
+  .messages-layout { height: calc(100vh - 184px); border-radius: 18px; }
+  .thread-body { padding: 12px 12px 6px; }
+  .msg-row { max-width: 92%; }
+  .settings-grid > .span-12, .settings-grid > .span-7, .settings-grid > .span-5 { grid-column: span 12; }
+  .account-top { align-items: flex-start; }
+  .page-head { align-items: flex-start; }
+  .login-option { padding: 11px; gap: 10px; }
+  .opt-text small { font-size: 11px; }
+  .notif-pop { top: 56px; right: 10px; left: 10px; width: auto; max-height: 68vh; }
+  .ann-body { padding-left: 15px; padding-right: 15px; }
+  .ann-head { gap: 10px; padding: 13px; }
+  .ann-date { width: 40px; height: 46px; }
+  .lit-row { flex-wrap: wrap; gap: 10px; }
+  .lit-row .btn { margin-left: 54px; }
+  .schedule-bar { padding: 10px 12px; }
+  .week-label { min-width: 0; }
+  .grades-hero { padding: 18px 16px; }
+  .lock-note { display: block; }
+  .modal-actions .btn { flex: 1 1 auto; }
+  .toasts { bottom: 82px; }
+}
+
+@media (max-width: 420px) {
+  .code-box { flex-direction: column; align-items: stretch; }
+  .user-code { font-size: 25px; text-align: center; }
+  .top-title { font-size: 14px; }
+  .stat-body small { display: none; }
+  .abs-list-card .abs-row { flex-wrap: wrap; }
+  .g-legend { display: none; }
+}
+
+@media (max-width: 1240px) {
+  .week-scroll { display: none; }
+  .day-agenda { display: flex; }
+}
+
+@media (max-width: 640px) {
+  .install-row { flex-wrap: wrap; }
+  .install-row > .btn { width: 100%; justify-content: center; }
+  .schedule-bar { gap: 8px; }
+  .schedule-bar .week-nav { width: 100%; }
+  .week-label { flex: 1; min-width: 0; }
+  .schedule-meta { width: 100%; justify-content: flex-start; }
+  .sday-tab { min-height: 54px; padding: 7px 1px 6px; border-radius: 13px; }
+  .sday-num { font-size: 16px; }
+  .agenda-card { padding: 11px; gap: 10px; }
+}
+
+/* Installed PWA (standalone display): keep content clear of notches and the home indicator. */
+@media (display-mode: standalone) {
+  .topbar { padding-top: calc(10px + env(safe-area-inset-top, 0px)); }
+  .sidebar { padding-top: calc(20px + env(safe-area-inset-top, 0px)); padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); padding-left: calc(14px + env(safe-area-inset-left, 0px)); }
+  body { overscroll-behavior-y: contain; }
+}
+
+@media (display-mode: standalone) and (max-width: 920px) {
+  .page { padding-bottom: calc(106px + env(safe-area-inset-bottom, 0px)); }
+  .bottom-nav { bottom: calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .more-sheet { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px)); }
+  .toasts { bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  .notif-pop, .year-pop { top: calc(50px + env(safe-area-inset-top, 0px)); }
+}
+
+/* ------------------------------------------- help desk, login, exports */
+.sched-export { margin-left: auto; }
+
+@media (max-width: 640px) {
+  .help-head { padding: 14px; }
+  .help-h { font-size: 19px; }
+  .help-head-actions { width: 100%; justify-content: space-between; }
+  .help-tabs { width: 100%; }
+  .help-tabs .seg { flex: 1; }
+  .help-toolbar > .btn, .help-toolbar > .muted { width: 100%; }
+  .help-toolbar > .btn { justify-content: center; }
+  .help-search { max-width: none; }
+  .ticket-card { align-items: flex-start; padding: 11px 12px; gap: 10px; }
+  .ticket-title, .ticket-meta { white-space: normal; overflow-wrap: anywhere; }
+  .ticket-side { flex-direction: column; align-items: flex-end; }
+  .help-ticket-head, .help-thread-card { padding: 14px; }
+  .help-form-actions .btn { flex: 1 1 auto; }
+  .login-install { flex-wrap: wrap; }
+  .login-install .btn { width: 100%; justify-content: center; }
+  .sched-export { margin-left: 0; }
+}
