@@ -102,5 +102,6 @@ export function renderSettings(app) {
           ${seg('set-setting', 'textSize', [['small', t('settings.text_size.small')], ['normal', t('settings.text_size.normal')], ['large', t('settings.text_size.large')]], local.textSize || 'normal')}</div>
       </section>
     </div>
+    <div class="ext-credit">${icon('star')} <span>${e(t('settings.credit'))} <a href="https://github.com/landmine111" target="_blank" rel="noopener noreferrer">Bosnianlandmine</a></span></div>
   </div>`;
 }

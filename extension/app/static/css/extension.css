@@ -150,3 +150,17 @@
   .plan-row { grid-template-columns: minmax(0, 1fr) auto; }
   .plan-avg { grid-column: 1 / -1; margin-top: -5px; text-align: left; }
 }
+
+/* Credit line in Settings. */
+.ext-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 2px 0 4px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.ext-credit svg { width: 13px; height: 13px; flex: none; }
+.ext-credit a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.ext-credit a:hover { text-decoration: underline; }

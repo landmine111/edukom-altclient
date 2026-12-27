@@ -40,6 +40,8 @@ def build_firefox() -> tuple[Path, Path]:
         "name": chrome_manifest["name"],
         "version": chrome_manifest["version"],
         "description": chrome_manifest["description"],
+        "homepage_url": chrome_manifest["homepage_url"],
+        "developer": {"name": "Bosnianlandmine", "url": "https://github.com/landmine111"},
         "icons": chrome_manifest["icons"],
         "action": chrome_manifest["action"],
         "browser_specific_settings": {

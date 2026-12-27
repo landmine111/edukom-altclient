@@ -155,7 +155,7 @@ export class KompasEngine {
   }
   publicConfig() {
     return {
-      version: 'ext-0.4.1',
+      version: 'ext-0.4.2',
       api_base: 'https://ucenik.edukom.org',
       api_host: 'ucenik.edukom.org',
       login_mode: 'device',
@@ -1129,7 +1129,7 @@ export class KompasEngine {
     }
     const stats = this.store.stats();
     return {
-      version: 'ext-0.4.1', generatedAt: nowIso(), config: this.publicConfig(), auth,
+      version: 'ext-0.4.2', generatedAt: nowIso(), config: this.publicConfig(), auth,
       authenticated: auth.authenticated, hasData, profile, header, claims: auth.claims,
       years: yearsList, currentYear, data, resources: resMeta, lastSync, sync: job,
       nextSyncAt,

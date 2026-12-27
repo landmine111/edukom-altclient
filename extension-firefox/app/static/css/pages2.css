@@ -231,6 +231,8 @@ button.cal-cell:hover { border-color: var(--line-strong); transform: translateY(
 .about-foot { display: flex; flex-direction: column; gap: 6px; margin-top: 13px; font-size: 11px; color: var(--muted); line-height: 1.5; }
 .about-foot span { display: flex; gap: 6px; align-items: flex-start; }
 .about-foot svg { width: 13px; height: 13px; margin-top: 2px; flex: none; }
+.about-foot a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.about-foot a:hover { text-decoration: underline; }
 
 /* PWA install card */
 .install-card { background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 8%, var(--surface)) 0%, var(--surface) 58%); }
