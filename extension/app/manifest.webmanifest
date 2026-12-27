@@ -2,7 +2,7 @@
   "id": "/app/",
   "name": "Kompas — Edukom student client",
   "short_name": "Kompas",
-  "description": "Alternative student client for Edukom with live sync and an offline cache. Grades, schedule, absences, messages and announcements in one app.",
+  "description": "An Alternative Edukom client",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/app/",
