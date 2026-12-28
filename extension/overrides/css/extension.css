@@ -177,3 +177,11 @@
 @media (max-width: 920px) {
   .ext-credit { right: 12px; bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
 }
+
+/* Keep mobile bottom UI above browser and system bars in the embedded overlay. */
+@media (max-width: 920px) {
+  .page { padding-bottom: calc(106px + env(safe-area-inset-bottom, 0px)); }
+  .bottom-nav { bottom: calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .more-sheet { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+  .toasts { bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+}

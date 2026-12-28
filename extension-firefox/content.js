@@ -14,6 +14,7 @@
   let lastSig = '';
   let invalidSig = '';
   let refreshPromise = null;
+  let viewportBound = false;
 
   // Token bridge
   function lsGet(key) {
@@ -67,12 +68,32 @@
     }, 50);
   }
 
+  function fitHost() {
+    if (!host) return;
+    const vv = window.visualViewport;
+    const height = Math.round((vv && vv.height) || window.innerHeight || 0);
+    if (height > 0) host.style.setProperty('height', `${height}px`, 'important');
+  }
+
+  function bindViewport() {
+    if (viewportBound) return;
+    viewportBound = true;
+    window.addEventListener('resize', fitHost, { passive: true });
+    window.addEventListener('orientationchange', fitHost, { passive: true });
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', fitHost, { passive: true });
+      window.visualViewport.addEventListener('scroll', fitHost, { passive: true });
+    }
+  }
+
   function createHost() {
     if (host) return host;
     host = document.createElement('div');
     host.id = 'kompas-ext-root';
     host.setAttribute('data-kompas-ext', '1');
     (document.documentElement || document.body).appendChild(host);
+    bindViewport();
+    fitHost();
     return host;
   }
 
@@ -81,6 +102,7 @@
       if (iframe) return;
       const h = createHost();
       h.style.display = '';
+      fitHost();
       iframe = document.createElement('iframe');
       iframe.id = 'kompas-ext-frame';
       iframe.title = 'Kompas';
