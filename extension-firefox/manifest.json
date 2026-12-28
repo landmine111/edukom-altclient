@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Kompas",
-  "version": "0.4.5",
+  "version": "0.4.6",
   "description": "An Alternative Edukom client",
   "homepage_url": "https://github.com/landmine111",
   "developer": {
@@ -24,7 +24,7 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "kompas@example.com",
-      "strict_min_version": "140.0",
+      "strict_min_version": "142.0",
       "data_collection_permissions": {
         "required": [
           "none"

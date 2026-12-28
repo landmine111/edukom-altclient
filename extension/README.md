@@ -1,7 +1,7 @@
 # Kompas browser extension
 
 A Manifest V3 extension for Chromium browsers (Chrome, Edge, Brave, Opera,
-Vivaldi) and Firefox, version 0.4.5, that turns `https://ucenik.edukom.org` into
+Vivaldi) and Firefox, version 0.4.6, that turns `https://ucenik.edukom.org` into
 the Kompas experience with **no Kompas server involved**.
 
 - The user logs in on Edukom normally (Microsoft sign-in). When a session exists,
@@ -65,7 +65,7 @@ Created by [Bosnianlandmine](https://github.com/landmine111).
 
 ```
 extension/               Chromium build folder (also shared source)
-  manifest.json        Chromium MV3 manifest (name: Kompas, version 0.4.5, minimal permissions)
+  manifest.json        Chromium MV3 manifest (name: Kompas, version 0.4.6, minimal permissions)
   background.js        toolbar action -> standalone app page (browser || chrome)
   content.js           page overlay + Edukom session/API/media/hub bridge (browser || chrome)
   content.css          overlay + classic-toggle styles
@@ -95,7 +95,7 @@ extension/               Chromium build folder (also shared source)
   build_firefox.py     runs build.py, then assembles extension-firefox/ and dist/*.xpi
 extension-firefox/     generated Firefox MV3 build (loadable folder)
 dist/
-  kompas-firefox-0.4.5.xpi  packaged Firefox build (generated)
+  kompas-firefox-0.4.6.xpi  packaged Firefox build (generated)
 ```
 
 ## Build & load
@@ -118,7 +118,7 @@ python extension/build_firefox.py
 ```
 
 This rebuilds the shared app and generates `extension-firefox/` plus
-`dist/kompas-firefox-0.4.5.xpi`. The Firefox manifest uses a Gecko add-on id
+`dist/kompas-firefox-0.4.6.xpi`. The Firefox manifest uses a Gecko add-on id
 (`kompas@example.com`), a background event page (`background.scripts`)
 instead of a service worker, and `data_collection_permissions: none`.
 
@@ -162,10 +162,9 @@ for extension-only work.
   Edukom login, overlay injection into the Edukom tab, Serbian Latin UI, live
   data, settings, grades hero with collapsed planner/comparison, planner expand,
   and authenticated direct fetch from the `moz-extension://` origin (status 200).
-  `web-ext lint` reports 0 errors and 5 warnings (4 existing `innerHTML`
-  warnings in the shared web app, 1 Firefox-for-Android manifest note).
-- Firefox build notes: `strict_min_version` is `140.0` (required for
-  `data_collection_permissions`); the overlay iframe uses
+  `web-ext lint` reports 0 errors and 0 warnings.
+- Firefox build notes: `strict_min_version` is `142.0` (supports
+  `data_collection_permissions` on Firefox for Android as well as desktop); the overlay iframe uses
   `moz-extension://<uuid>/app/index.html` and `window.postMessage` works with
   the `moz-extension://` origin unchanged.
 - Read pages, search/filters, grades planner, CSV/JSON export, official-style

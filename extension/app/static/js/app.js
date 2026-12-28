@@ -167,12 +167,18 @@ function toggleTheme() {
   render();
 }
 
+function setHtml(el, html) {
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  el.replaceChildren(...Array.from(doc.body.childNodes));
+}
+
 // Toasts
 function paintToasts() {
   const root = document.getElementById('toasts-root');
   if (!root) return;
-  root.innerHTML = renderToasts(app).replace(/^<div class="toasts" id="toasts">/, '').replace(/<\/div>$/, '');
-  if (root.innerHTML.trim()) root.classList.add('has-toasts'); else root.classList.remove('has-toasts');
+  const html = renderToasts(app).replace(/^<div class="toasts" id="toasts">/, '').replace(/<\/div>$/, '');
+  setHtml(root, html);
+  if (root.childElementCount) root.classList.add('has-toasts'); else root.classList.remove('has-toasts');
 }
 
 function toast(message, type = 'info', timeout = 4400, action = null) {
@@ -520,7 +526,7 @@ function render(opts = {}) {
   const prevOverlay = app._renderedOverlay || null;
 
   if (!s) {
-    root.innerHTML = splashHtml();
+    setHtml(root, splashHtml());
     paintToasts();
     return;
   }
@@ -531,9 +537,9 @@ function render(opts = {}) {
   if (nextOverlay && !prevOverlay) app._overlayOpener = focusKey(document.activeElement);
 
   if (showLogin) {
-    root.innerHTML = `<div class="view-login">${renderLogin(app)}</div>`;
+    setHtml(root, `<div class="view-login">${renderLogin(app)}</div>`);
   } else {
-    root.innerHTML = renderApp(app);
+    setHtml(root, renderApp(app));
     // Animate only on real route changes.
     if (prevRoute !== app.route) {
       const ps = root.querySelector('.page-stack');
