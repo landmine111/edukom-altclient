@@ -378,7 +378,6 @@ export function renderGrades(app) {
       ${plan ? `<div class="planner-body">
         <div class="planner-now">${e(t('grades.planner.now', { avg: U.fmtNum(plan.avg, 2), word: U.averageWord(plan.avg), n: plan.n }))}</div>
         ${planBody}
-        <div class="planner-note muted small">${e(t('grades.planner.note'))}</div>
       </div>` : `<div class="muted small">${e(t('grades.no_grades'))}</div>`}
     </div>` : ''}
   </section>`;
